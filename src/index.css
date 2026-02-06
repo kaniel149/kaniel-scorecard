@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Heebo', sans-serif;
+  background-color: #0A0A0A;
+  color: #FFFFFF;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[dir="rtl"] body,
+[dir="rtl"] * {
+  font-family: 'Heebo', 'Inter', sans-serif;
+}
+
+::selection {
+  background-color: rgba(0, 102, 255, 0.3);
+}
+
+input::placeholder {
+  color: #666;
+}
+
+input:focus {
+  outline: none;
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #0066FF 0%, #3399FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
